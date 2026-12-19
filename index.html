@@ -76,7 +76,7 @@ function update(){const data=calculate(Number($('old').value),Number($('next').v
 for(const id of ['old','next','sens'])$(id).addEventListener('input',update);document.querySelectorAll('[data-dpi]').forEach(btn=>btn.addEventListener('click',()=>{$('next').value=btn.dataset.dpi;update()}));$('copy').addEventListener('click',async()=>{try{await copyText($('copy').dataset.result);$('notice').textContent='Copied'}catch{$('notice').textContent='Copy unavailable; select the result.'}});update();
 const audio=$('audio'),wave=$('wave'),BARS=45,bars=[];for(let i=0;i<BARS;i++){const bar=document.createElement('i');wave.append(bar);bars.push(bar)}
 let context,analyser,data,source,waitingAutoplay=true,sourceIndex=0,sourceGeneration=0;
-const audioSources=['./Kxllswxtch%20-%20WASTE%20%5BOfficial%20Video%5D.mp3','https://raw.githubusercontent.com/realceeeeee/realceeeeee.github.io/main/Kxllswxtch%20-%20WASTE%20%5BOfficial%20Video%5D.mp3'];
+const audioSources=['./waste.mp3','https://raw.githubusercontent.com/realceeeeee/realceeeeee.github.io/main/waste.mp3'];
 const playIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',pauseIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
 const clock=t=>!Number.isFinite(t)?'0:00':Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 const safeVolume=()=>{try{const v=localStorage.getItem('century-volume');return v===null?.4:Math.max(0,Math.min(1,Number(v)||0))}catch{return .4}};audio.volume=safeVolume();$('volume').value=audio.volume;
