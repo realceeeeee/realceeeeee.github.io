@@ -51,7 +51,7 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
 <div class="wave" id="wave" aria-hidden="true"></div>
 <div class="timeline"><span id="elapsed">0:00</span><input id="seek" aria-label="Audio position" type="range" min="0" max="0" value="0" step=".1" disabled><span id="duration">0:00</span></div>
 <div class="audio-options"><label class="volume">Volume <input type="range" id="volume" min="0" max="1" step=".05" value=".4"></label></div>
-<audio id="audio" preload="auto" playsinline loop></audio>
+<audio id="audio" preload="auto" playsinline loop crossorigin="anonymous"></audio>
 </section>
 <section class="tools-section">
 <button class="tool-toggle glow" id="toolToggle" aria-expanded="false" aria-controls="calc"><span class="tool-icon">⌖</span><span class="tool-text"><span class="tool-title">DPI Tool</span><br><span class="tool-desc">Mouse sensitivity converter</span></span><span class="chevron" aria-hidden="true">›</span></button>
@@ -75,7 +75,8 @@ const fmt=v=>new Intl.NumberFormat('en-US',{maximumSignificantDigits:9}).format(
 function update(){const data=calculate(Number($('old').value),Number($('next').value),Number($('sens').value));$('notice').textContent='';$('out').textContent=data?fmt(data.result):'—';$('edpi').textContent=data?fmt(data.edpi):'—';$('ratio').textContent=data?fmt(data.ratio)+'×':'—';$('change').textContent=data?(data.change>0?'+':'')+fmt(data.change)+'%':'—';$('copy').disabled=!data;$('copy').dataset.result=data?String(Number(data.result.toPrecision(9))):''}
 for(const id of ['old','next','sens'])$(id).addEventListener('input',update);document.querySelectorAll('[data-dpi]').forEach(btn=>btn.addEventListener('click',()=>{$('next').value=btn.dataset.dpi;update()}));$('copy').addEventListener('click',async()=>{try{await copyText($('copy').dataset.result);$('notice').textContent='Copied'}catch{$('notice').textContent='Copy unavailable; select the result.'}});update();
 const audio=$('audio'),wave=$('wave'),BARS=45,bars=[];for(let i=0;i<BARS;i++){const bar=document.createElement('i');wave.append(bar);bars.push(bar)}
-let context,analyser,data,source,waitingAutoplay=true;
+let context,analyser,data,source,waitingAutoplay=true,sourceIndex=0,sourceGeneration=0;
+const audioSources=['./Kxllswxtch%20-%20WASTE%20%5BOfficial%20Video%5D.mp3','https://raw.githubusercontent.com/realceeeeee/realceeeeee.github.io/main/Kxllswxtch%20-%20WASTE%20%5BOfficial%20Video%5D.mp3'];
 const playIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg>',pauseIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';
 const clock=t=>!Number.isFinite(t)?'0:00':Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0');
 const safeVolume=()=>{try{const v=localStorage.getItem('century-volume');return v===null?.4:Math.max(0,Math.min(1,Number(v)||0))}catch{return .4}};audio.volume=safeVolume();$('volume').value=audio.volume;
@@ -83,16 +84,18 @@ function currentlyPlaying(){return !audio.paused&&!audio.ended}
 function reflectAudio(status){const playing=currentlyPlaying();$('play').innerHTML=playing?pauseIcon:playIcon;$('play').setAttribute('aria-label',playing?'Pause music':'Play music');document.querySelector('.disc').classList.toggle('playing',playing);$('audioStatus').textContent=status||(playing?'Playing':'Paused')}
 function attachAnalyser(){if(source||!context||context.state!=='running')return;try{analyser=context.createAnalyser();analyser.fftSize=256;analyser.smoothingTimeConstant=.76;data=new Uint8Array(analyser.frequencyBinCount);source=context.createMediaElementSource(audio);source.connect(analyser);analyser.connect(context.destination)}catch{analyser=null}}
 function enableAnalyser(gesture){try{if(!context){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;context=new AC()}if(context.state==='running')attachAnalyser();else if(gesture)context.resume().then(attachAnalyser).catch(()=>{})}catch{}}
-async function startMusic(gesture=false){try{if(gesture)enableAnalyser(true);await audio.play();waitingAutoplay=false;enableAnalyser(false);reflectAudio('Playing')}catch(e){if(e.name==='NotAllowedError'){waitingAutoplay=true;reflectAudio('Tap to start music')}else if(e.name!=='AbortError'){waitingAutoplay=false;reflectAudio('Unable to play this file')}}}
+function loadSource(index){sourceIndex=index;sourceGeneration++;waitingAutoplay=true;audio.src=audioSources[index];reflectAudio('Loading…');startMusic(false)}
+function tryFallback(){if(sourceIndex+1<audioSources.length){loadSource(sourceIndex+1);return true}return false}
+async function startMusic(gesture=false){const generation=sourceGeneration;try{if(gesture)enableAnalyser(true);await audio.play();if(generation!==sourceGeneration)return;waitingAutoplay=false;enableAnalyser(false);reflectAudio('Playing')}catch(e){if(generation!==sourceGeneration)return;if(e.name==='NotAllowedError'){waitingAutoplay=true;reflectAudio('Tap to start music')}else if(e.name!=='AbortError'){if(!tryFallback()){waitingAutoplay=false;reflectAudio('Unable to play this file')}}}}
 function syncPosition(){if(Number.isFinite(audio.duration)&&audio.duration>0){$('duration').textContent=clock(audio.duration);$('seek').max=audio.duration;$('seek').disabled=false;$('elapsed').textContent=clock(audio.currentTime);$('seek').value=audio.currentTime}}
 $('play').onclick=()=>{if(audio.paused)startMusic(true);else{waitingAutoplay=false;audio.pause()}};
 $('seek').oninput=()=>{if(Number.isFinite(audio.duration))audio.currentTime=Number($('seek').value)};$('volume').oninput=()=>{audio.volume=Number($('volume').value);try{localStorage.setItem('century-volume',String(audio.volume))}catch{}};
-audio.addEventListener('loadedmetadata',syncPosition);audio.addEventListener('durationchange',syncPosition);audio.addEventListener('timeupdate',syncPosition);audio.addEventListener('play',()=>{waitingAutoplay=false;reflectAudio('Playing')});audio.addEventListener('pause',()=>{if(!waitingAutoplay)reflectAudio('Paused')});audio.addEventListener('error',()=>{waitingAutoplay=false;reflectAudio('This audio file could not be opened')});
+audio.addEventListener('loadedmetadata',syncPosition);audio.addEventListener('durationchange',syncPosition);audio.addEventListener('timeupdate',syncPosition);audio.addEventListener('play',()=>{waitingAutoplay=false;reflectAudio('Playing')});audio.addEventListener('pause',()=>{if(!waitingAutoplay)reflectAudio('Paused')});audio.addEventListener('error',()=>{if(!audio.error)return;if(!tryFallback()){waitingAutoplay=false;reflectAudio('This audio file could not be opened')}});
 function firstGesture(event){if(!waitingAutoplay||event.target?.closest?.('#play'))return;startMusic(true)}
 document.addEventListener('click',firstGesture);document.addEventListener('keydown',firstGesture);
 function animateWave(t){const time=t/1000;const actual=analyser&&context?.state==='running'&&currentlyPlaying();const playing=currentlyPlaying();if(actual)analyser.getByteFrequencyData(data);bars.forEach((bar,i)=>{const envelope=.34+.66*Math.sin(Math.PI*(i+4)/(BARS+8));const idle=.14+.67*Math.abs(Math.sin(i*.65+time*(playing?4.8:1.55))*.62+Math.sin(i*.27-time*(playing?3.3:1.1))*.38);const strength=actual?Math.max(.09,data[Math.floor(2+(i/(BARS-1))**1.5*92)]/255):idle*envelope*.66;bar.style.transform='scaleY('+((reduced)?(.2+.3*Math.sin(i*.7)**2):strength)+')'});if(!reduced)requestAnimationFrame(animateWave)}
 requestAnimationFrame(animateWave);
-audio.src='./Kxllswxtch%20-%20WASTE%20%5BOfficial%20Video%5D.mp3';startMusic(false);
+loadSource(0);
 // An original procedural monochrome cherry-blossom wallpaper. No external files.
 const canvas=$('wallpaper'),ctx=canvas.getContext('2d'),tree=document.createElement('canvas'),tc=tree.getContext('2d');let width,height,petals=[],last=0;
 function rng(seed){return()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296}}
