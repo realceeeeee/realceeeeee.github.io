@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CEEEEEE — Mouse Sensitivity Lab</title>
+<meta name="description" content="A free browser-based mouse sensitivity and eDPI calculator.">
+<style>
+:root{color-scheme:dark;--bg:#0b0c11;--panel:#13151d;--line:#262b38;--text:#eff1f6;--muted:#9ba4b5;--accent:#a9b5ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% 0%,#20263a 0%,transparent 42%),var(--bg);color:var(--text);font:15px/1.6 system-ui,sans-serif;min-height:100vh}main{max-width:980px;margin:auto;padding:40px 24px 60px}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:22px;gap:12px}.brand{font-weight:900;letter-spacing:.13em;color:var(--accent)}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}header a{color:var(--muted);font-size:13px}.hero{padding:57px 0 30px}h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.05em;line-height:1.04;margin:0 0 16px}.hero p{color:var(--muted);margin:0;max-width:550px}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.panel{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:25px}h2{font-size:19px;margin:0 0 20px;letter-spacing:-.025em}label{display:block;color:var(--muted);font-size:13px;margin:16px 0 6px}input{width:100%;padding:12px 14px;border:1px solid var(--line);background:#0d0f15;color:var(--text);font:inherit;border-radius:8px;outline:none}input:focus{border-color:var(--accent)}.split{display:grid;grid-template-columns:1fr 1fr;gap:14px}.presets{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}button{background:#242838;color:#d9def1;border:1px solid #34394a;border-radius:7px;padding:7px 12px;font:inherit;cursor:pointer}button:hover{background:#363e57}.result{border-top:1px solid var(--line);margin-top:24px;padding-top:20px}.value{font-size:clamp(32px,5vw,47px);line-height:1.3;font-weight:800;letter-spacing:-.04em;color:var(--accent);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.sub{color:var(--muted);font-size:13px}.metric{border-bottom:1px solid var(--line);padding:13px 0}.metric:last-child{border:0}.metric strong{display:block;font-size:26px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.formula{font-size:12px;color:var(--muted);background:#0d0f15;border:1px solid var(--line);padding:12px;border-radius:8px;margin-top:18px}.note{font-size:13px;color:var(--muted);margin:22px 0 0}footer{margin-top:50px;border-top:1px solid var(--line);padding-top:15px;color:var(--muted);font-size:12px}@media(max-width:700px){.layout{grid-template-columns:1fr}main{padding:24px 16px 45px}.hero{padding-top:35px}}
+</style>
+</head>
+<body><main>
+<header><div class="brand">CEEEEEE<span style="color:#6e7899">.LAB</span></div><a href="https://github.com/realhjc">GitHub ↗</a></header>
+<section class="hero"><h1>Mouse sensitivity lab.</h1><p>Change your mouse DPI without losing your familiar aim. Enter your current setup and calculate the equivalent sensitivity instantly.</p></section>
+<div class="layout"><section class="panel"><h2>DPI converter</h2>
+<div class="split"><div><label for="old">Current DPI</label><input id="old" type="number" min="1" step="1" value="800"></div><div><label for="next">New DPI</label><input id="next" type="number" min="1" step="1" value="1600"></div></div>
+<div class="presets" aria-label="New DPI presets"><button data-dpi="400">400</button><button data-dpi="800">800</button><button data-dpi="1600">1600</button><button data-dpi="3200">3200</button></div>
+<label for="sens">Current in-game sensitivity</label><input id="sens" type="number" min="0.000001" step="any" value="1.5">
+<div class="result" aria-live="polite"><div class="sub">Equivalent new sensitivity</div><div class="value" id="out">0.75</div><button id="copy">Copy result</button> <span class="sub" id="notice" role="status"></span></div>
+<div class="formula">New sensitivity = current DPI × current sensitivity ÷ new DPI</div>
+</section>
+<section class="panel"><h2>Setup analysis</h2><div class="metric"><span class="sub">Effective DPI (eDPI)</span><strong id="edpi">1,200</strong><span class="sub">DPI × in-game sensitivity</span></div><div class="metric"><span class="sub">DPI change</span><strong id="ratio">2×</strong><span class="sub">New DPI ÷ current DPI</span></div><div class="metric"><span class="sub">Sensitivity change</span><strong id="change">−50%</strong><span class="sub">Relative to current sensitivity</span></div><p class="note">This calculation preserves eDPI for the same game and input settings. Different games may use different sensitivity scales, mouse acceleration or zoom multipliers.</p></section></div>
+<footer>CEEEEEE LAB · Free browser-based gaming utility. Calculations run locally; no inputs are transmitted.</footer>
+</main><script>
+const $=id=>document.getElementById(id);
+function calculate(oldDpi,newDpi,sensitivity){
+ if(![oldDpi,newDpi,sensitivity].every(v=>Number.isFinite(v)&&v>0))return null;
+ const edpi=oldDpi*sensitivity, ratio=newDpi/oldDpi, result=edpi/newDpi, change=(result/sensitivity-1)*100;
+ return [result,edpi,ratio,change].every(Number.isFinite)?{result,edpi,ratio,change}:null;
+}
+const fmt=v=>new Intl.NumberFormat('en-US',{maximumSignificantDigits:9}).format(v);
+function update(){
+ const data=calculate(Number($('old').value),Number($('next').value),Number($('sens').value));
+ $('notice').textContent='';
+ $('out').textContent=data?fmt(data.result):'—';
+ $('edpi').textContent=data?fmt(data.edpi):'—';
+ $('ratio').textContent=data?fmt(data.ratio)+'×':'—';
+ $('change').textContent=data?(data.change>0?'+':'')+fmt(data.change)+'%':'—';
+ $('copy').disabled=!data;
+ $('copy').dataset.result=data?String(Number(data.result.toPrecision(9))):'';
+}
+for(const id of ['old','next','sens'])$(id).addEventListener('input',update);
+document.querySelectorAll('[data-dpi]').forEach(btn=>btn.addEventListener('click',()=>{$('next').value=btn.dataset.dpi;update()}));
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('copy').dataset.result);$('notice').textContent='Copied';}catch{$('notice').textContent='Copy unavailable; select the result manually.';}});
+update();
+</script></body></html>
