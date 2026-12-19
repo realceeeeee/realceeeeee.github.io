@@ -51,7 +51,7 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
 <div class="wave" id="wave" aria-hidden="true"></div>
 <div class="timeline"><span id="elapsed">0:00</span><input id="seek" aria-label="Audio position" type="range" min="0" max="0" value="0" step=".1" disabled><span id="duration">0:00</span></div>
 <div class="audio-options"><label class="volume">Volume <input type="range" id="volume" min="0" max="1" step=".05" value=".4"></label></div>
-<audio id="audio" preload="auto" playsinline loop crossorigin="anonymous"></audio>
+<audio id="audio" autoplay preload="auto" playsinline loop crossorigin="anonymous"></audio>
 </section>
 <section class="tools-section">
 <button class="tool-toggle glow" id="toolToggle" aria-expanded="false" aria-controls="calc"><span class="tool-icon">⌖</span><span class="tool-text"><span class="tool-title">DPI Tool</span><br><span class="tool-desc">Mouse sensitivity converter</span></span><span class="chevron" aria-hidden="true">›</span></button>
@@ -84,15 +84,17 @@ function currentlyPlaying(){return !audio.paused&&!audio.ended}
 function reflectAudio(status){const playing=currentlyPlaying();$('play').innerHTML=playing?pauseIcon:playIcon;$('play').setAttribute('aria-label',playing?'Pause music':'Play music');document.querySelector('.disc').classList.toggle('playing',playing);$('audioStatus').textContent=status||(playing?'Playing':'Paused')}
 function attachAnalyser(){if(source||!context||context.state!=='running')return;try{analyser=context.createAnalyser();analyser.fftSize=256;analyser.smoothingTimeConstant=.76;data=new Uint8Array(analyser.frequencyBinCount);source=context.createMediaElementSource(audio);source.connect(analyser);analyser.connect(context.destination)}catch{analyser=null}}
 function enableAnalyser(gesture){try{if(!context){const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;context=new AC()}if(context.state==='running')attachAnalyser();else if(gesture)context.resume().then(attachAnalyser).catch(()=>{})}catch{}}
-function loadSource(index){sourceIndex=index;sourceGeneration++;waitingAutoplay=true;audio.src=audioSources[index];reflectAudio('Loading…');startMusic(false)}
+function loadSource(index){sourceIndex=index;sourceGeneration++;waitingAutoplay=true;audio.autoplay=true;audio.src=audioSources[index];reflectAudio('Loading…');startMusic(false)}
 function tryFallback(){if(sourceIndex+1<audioSources.length){loadSource(sourceIndex+1);return true}return false}
-async function startMusic(gesture=false){const generation=sourceGeneration;try{if(gesture)enableAnalyser(true);await audio.play();if(generation!==sourceGeneration)return;waitingAutoplay=false;enableAnalyser(false);reflectAudio('Playing')}catch(e){if(generation!==sourceGeneration)return;if(e.name==='NotAllowedError'){waitingAutoplay=true;reflectAudio('Tap to start music')}else if(e.name!=='AbortError'){if(!tryFallback()){waitingAutoplay=false;reflectAudio('Unable to play this file')}}}}
+async function startMusic(gesture=false){const generation=sourceGeneration;try{if(gesture)enableAnalyser(true);await audio.play();if(generation!==sourceGeneration)return;waitingAutoplay=false;enableAnalyser(false);reflectAudio('Playing')}catch(e){if(generation!==sourceGeneration)return;if(e.name==='NotAllowedError'){waitingAutoplay=true;reflectAudio('Tap anywhere to start music')}else if(e.name!=='AbortError'){if(!tryFallback()){waitingAutoplay=false;reflectAudio('Unable to play this file')}}}}
 function syncPosition(){if(Number.isFinite(audio.duration)&&audio.duration>0){$('duration').textContent=clock(audio.duration);$('seek').max=audio.duration;$('seek').disabled=false;$('elapsed').textContent=clock(audio.currentTime);$('seek').value=audio.currentTime}}
-$('play').onclick=()=>{if(audio.paused)startMusic(true);else{waitingAutoplay=false;audio.pause()}};
+$('play').onclick=()=>{if(audio.paused)startMusic(true);else{waitingAutoplay=false;audio.autoplay=false;audio.pause()}};
 $('seek').oninput=()=>{if(Number.isFinite(audio.duration))audio.currentTime=Number($('seek').value)};$('volume').oninput=()=>{audio.volume=Number($('volume').value);try{localStorage.setItem('century-volume',String(audio.volume))}catch{}};
 audio.addEventListener('loadedmetadata',syncPosition);audio.addEventListener('durationchange',syncPosition);audio.addEventListener('timeupdate',syncPosition);audio.addEventListener('play',()=>{waitingAutoplay=false;reflectAudio('Playing')});audio.addEventListener('pause',()=>{if(!waitingAutoplay)reflectAudio('Paused')});audio.addEventListener('error',()=>{if(!audio.error)return;if(!tryFallback()){waitingAutoplay=false;reflectAudio('This audio file could not be opened')}});
 function firstGesture(event){if(!waitingAutoplay||event.target?.closest?.('#play'))return;startMusic(true)}
-document.addEventListener('click',firstGesture);document.addEventListener('keydown',firstGesture);
+document.addEventListener('pointerup',firstGesture);document.addEventListener('click',firstGesture);document.addEventListener('keydown',firstGesture);
+function retryAutoplay(){if(waitingAutoplay&&audio.paused&&!audio.error&&document.visibilityState==='visible')startMusic(false)}
+audio.addEventListener('canplay',retryAutoplay);window.addEventListener('pageshow',retryAutoplay);document.addEventListener('visibilitychange',retryAutoplay);
 function animateWave(t){const time=t/1000;const actual=analyser&&context?.state==='running'&&currentlyPlaying();const playing=currentlyPlaying();if(actual)analyser.getByteFrequencyData(data);bars.forEach((bar,i)=>{const envelope=.34+.66*Math.sin(Math.PI*(i+4)/(BARS+8));const idle=.14+.67*Math.abs(Math.sin(i*.65+time*(playing?4.8:1.55))*.62+Math.sin(i*.27-time*(playing?3.3:1.1))*.38);const strength=actual?Math.max(.09,data[Math.floor(2+(i/(BARS-1))**1.5*92)]/255):idle*envelope*.66;bar.style.transform='scaleY('+((reduced)?(.2+.3*Math.sin(i*.7)**2):strength)+')'});if(!reduced)requestAnimationFrame(animateWave)}
 requestAnimationFrame(animateWave);
 loadSource(0);
