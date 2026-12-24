@@ -1,60 +1,84 @@
 {
-  "updatedAt": null,
-  "items": [],
+  "updatedAt": "2026-12-24T00:19:06.912679+00:00",
   "sources": [
     {
       "name": "Brawl Stars",
       "url": "https://supercell.com/en/games/brawlstars/blog/",
-      "status": "pending",
+      "status": "ok",
       "count": 0
     },
     {
       "name": "Clash Royale",
       "url": "https://supercell.com/en/games/clashroyale/blog/",
-      "status": "pending",
+      "status": "ok",
       "count": 0
     },
     {
       "name": "Clash of Clans",
       "url": "https://supercell.com/en/games/clashofclans/blog/",
-      "status": "pending",
+      "status": "ok",
       "count": 0
     },
     {
       "name": "Hay Day",
       "url": "https://supercell.com/en/games/hayday/blog/",
-      "status": "pending",
+      "status": "ok",
       "count": 0
     },
     {
       "name": "Fortnite",
-      "url": "https://www.fortnite.com/news/",
-      "status": "pending",
+      "url": "https://www.fortnite.com/news",
+      "status": "unavailable",
       "count": 0
     },
     {
       "name": "Rocket League",
       "url": "https://www.rocketleague.com/en/news/",
-      "status": "pending",
+      "status": "unavailable",
       "count": 0
     },
     {
       "name": "Minecraft",
       "url": "https://www.minecraft.net/en-us/articles",
-      "status": "pending",
+      "status": "unavailable",
       "count": 0
     },
     {
-      "name": "Medal",
+      "name": "Roblox / Medal",
       "url": "https://medal.tv/learn",
-      "status": "pending",
+      "status": "ok",
       "count": 0
     },
     {
       "name": "Twitch Drops",
       "url": "https://www.twitch.tv/drops/campaigns",
-      "status": "pending",
+      "status": "account",
+      "count": 0
+    },
+    {
+      "name": "Discord Quests",
+      "url": "https://discord.com/quests",
+      "status": "account",
+      "count": 0
+    },
+    {
+      "name": "Medal Quests",
+      "url": "https://medal.tv/quests",
+      "status": "account",
+      "count": 0
+    },
+    {
+      "name": "Supercell Store",
+      "url": "https://store.supercell.com/",
+      "status": "account",
+      "count": 0
+    },
+    {
+      "name": "Epic Games Store",
+      "url": "https://store.epicgames.com/free-games?lang=nl",
+      "status": "account",
       "count": 0
     }
-  ]
+  ],
+  "items": []
 }
