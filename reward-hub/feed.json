@@ -1,0 +1,60 @@
+{
+  "updatedAt": null,
+  "items": [],
+  "sources": [
+    {
+      "name": "Brawl Stars",
+      "url": "https://supercell.com/en/games/brawlstars/blog/",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Clash Royale",
+      "url": "https://supercell.com/en/games/clashroyale/blog/",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Clash of Clans",
+      "url": "https://supercell.com/en/games/clashofclans/blog/",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Hay Day",
+      "url": "https://supercell.com/en/games/hayday/blog/",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Fortnite",
+      "url": "https://www.fortnite.com/news/",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Rocket League",
+      "url": "https://www.rocketleague.com/en/news/",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Minecraft",
+      "url": "https://www.minecraft.net/en-us/articles",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Medal",
+      "url": "https://medal.tv/learn",
+      "status": "pending",
+      "count": 0
+    },
+    {
+      "name": "Twitch Drops",
+      "url": "https://www.twitch.tv/drops/campaigns",
+      "status": "pending",
+      "count": 0
+    }
+  ]
+}
