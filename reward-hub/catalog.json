@@ -1,0 +1,317 @@
+{
+  "verifiedOn": "2026-12-24",
+  "items": [
+    {
+      "id": "xbox",
+      "category": "Subscriptions",
+      "game": "Xbox",
+      "title": "Xbox Game Pass Ultimate",
+      "label": "€20.99 / month (NL)",
+      "description": "Fortnite Crew; EA Play; Ubisoft+ Classics; Xbox and PC games; cloud gaming on supported devices.",
+      "url": "https://www.xbox.com/nl-NL/xbox-game-pass/compare",
+      "source": "https://www.xbox.com/nl-NL/games/store/xbox-game-pass-ultimate/CFQ7TTC0KHS0/0007/CFQ7TTC0LKQ9"
+    },
+    {
+      "id": "prime",
+      "category": "Subscriptions",
+      "game": "Amazon",
+      "title": "Amazon Prime",
+      "label": "Paid membership",
+      "description": "Prime Video; eligible delivery; Luna Standard cloud games, GameNight and claimable games in the Netherlands; Amazon Photos.",
+      "url": "https://www.amazon.nl/prime",
+      "source": "https://digprjsurvey.amazon.com/csad/help/node/TXHVI0WFpYnGXsA0Gm"
+    },
+    {
+      "id": "pspremium",
+      "category": "Subscriptions",
+      "game": "PlayStation",
+      "title": "PlayStation Plus Premium",
+      "label": "Paid membership",
+      "description": "Essential and Extra benefits; Ubisoft+ Classics; game trials; classic catalogue; cloud streaming on supported devices; selected member packs.",
+      "url": "https://www.playstation.com/nl-nl/ps-plus/",
+      "source": "https://www.playstation.com/nl-nl/support/subscriptions/purchase-ubisoft-classics-playstation/"
+    },
+    {
+      "id": "psextra",
+      "category": "Subscriptions",
+      "game": "PlayStation",
+      "title": "PlayStation Plus Extra",
+      "label": "Paid membership",
+      "description": "Monthly games; online multiplayer; game catalogue; Ubisoft+ Classics; eligible member packs.",
+      "url": "https://www.playstation.com/nl-nl/ps-plus/",
+      "source": "https://www.playstation.com/nl-nl/support/subscriptions/purchase-ubisoft-classics-playstation/"
+    },
+    {
+      "id": "pcgp",
+      "category": "Subscriptions",
+      "game": "Xbox",
+      "title": "PC Game Pass",
+      "label": "Paid membership",
+      "description": "PC game catalogue; EA Play; selected day-one PC releases.",
+      "url": "https://www.xbox.com/nl-NL/xbox-game-pass/pc-game-pass",
+      "source": "https://www.xbox.com/nl-NL/xbox-game-pass/compare"
+    },
+    {
+      "id": "crew",
+      "category": "Subscriptions",
+      "game": "Fortnite",
+      "title": "Fortnite Crew",
+      "label": "Paid membership",
+      "description": "V-Bucks; Battle Pass; LEGO Pass; Music Pass; Rocket League Rocket Pass Premium. Also included in Game Pass Ultimate.",
+      "url": "https://www.fortnite.com/fortnite-crew-subscription",
+      "source": "https://www.xbox.com/nl-NL/xbox-game-pass/compare"
+    },
+    {
+      "id": "nso",
+      "category": "Subscriptions",
+      "game": "Nintendo",
+      "title": "Nintendo Switch Online + Expansion Pack",
+      "label": "Paid membership",
+      "description": "Online play; cloud saves for eligible games; classic game catalogues; selected DLC including Mario Kart 8 Deluxe and Animal Crossing.",
+      "url": "https://www.nintendo.com/nl-nl/Nintendo-Switch-Online/Nintendo-Switch-Online-Overzicht-1183143.html",
+      "source": "https://www.nintendo.com/nl-nl/Nintendo-Switch-Online/Veelgestelde-vragen/Veelgestelde-vragen-1374625.html"
+    },
+    {
+      "id": "apple",
+      "category": "Subscriptions",
+      "game": "Apple",
+      "title": "Apple One",
+      "label": "Paid bundle",
+      "description": "Apple Arcade; Apple Music; Apple TV+; iCloud+. Exact bundle varies by plan.",
+      "url": "https://www.apple.com/nl/apple-one/",
+      "source": "https://www.apple.com/nl/apple-one/"
+    },
+    {
+      "id": "ea",
+      "category": "Subscriptions",
+      "game": "EA",
+      "title": "EA Play",
+      "label": "Paid membership",
+      "description": "Selected EA games; game trials; member benefits. Included with PC Game Pass and Game Pass Ultimate.",
+      "url": "https://www.ea.com/ea-play",
+      "source": "https://www.ea.com/ea-play"
+    },
+    {
+      "id": "ubi",
+      "category": "Subscriptions",
+      "game": "Ubisoft",
+      "title": "Ubisoft+ Classics",
+      "label": "Paid membership",
+      "description": "Selected back catalogue; included with Game Pass Ultimate and PlayStation Plus Extra/Premium.",
+      "url": "https://www.ubisoft.com/ubisoft-plus",
+      "source": "https://www.playstation.com/nl-nl/games/ubisoft-plus-classics/"
+    },
+    {
+      "id": "arcade",
+      "category": "Subscriptions",
+      "game": "Apple",
+      "title": "Apple Arcade",
+      "label": "Paid membership",
+      "description": "Game catalogue without ads or in-app purchases; also part of Apple One.",
+      "url": "https://www.apple.com/nl/apple-arcade/",
+      "source": "https://www.apple.com/nl/apple-arcade/"
+    },
+    {
+      "id": "realms",
+      "category": "Subscriptions",
+      "game": "Minecraft",
+      "title": "Minecraft Realms Plus",
+      "label": "Paid membership",
+      "description": "Personal Bedrock realm; curated Marketplace content; online play with invited friends.",
+      "url": "https://www.minecraft.net/en-us/realms",
+      "source": "https://www.minecraft.net/en-us/realms"
+    },
+    {
+      "id": "brawl",
+      "category": "Supercell",
+      "game": "Brawl Stars",
+      "title": "Brawl Stars Store",
+      "label": "Check store",
+      "description": "Current store offers, eligible free gifts and code redemption. Sign in with Supercell ID on the official store.",
+      "url": "https://store.supercell.com/brawlstars",
+      "source": "https://support.supercell.com/supercell-store/en/articles/what-is-the-supercell-store-4.html"
+    },
+    {
+      "id": "clash",
+      "category": "Supercell",
+      "game": "Clash Royale",
+      "title": "Clash Royale Store",
+      "label": "Check store",
+      "description": "Check the store for free promotions, cosmetics and valid store codes.",
+      "url": "https://store.supercell.com/clashroyale",
+      "source": "https://store.supercell.com/clashroyale"
+    },
+    {
+      "id": "coc",
+      "category": "Supercell",
+      "game": "Clash of Clans",
+      "title": "Clash of Clans Store",
+      "label": "Check store",
+      "description": "Check for free store gifts and official promotional codes.",
+      "url": "https://store.supercell.com/clashofclans",
+      "source": "https://store.supercell.com/clashofclans"
+    },
+    {
+      "id": "hayday",
+      "category": "Supercell",
+      "game": "Hay Day",
+      "title": "Hay Day Store",
+      "label": "Check store",
+      "description": "Seasonal store rewards and official offers; availability depends on your account.",
+      "url": "https://store.supercell.com/hayday",
+      "source": "https://store.supercell.com/hayday"
+    },
+    {
+      "id": "scid",
+      "category": "Supercell",
+      "game": "Supercell",
+      "title": "Supercell ID Rewards",
+      "label": "Account check",
+      "description": "Cross-game missions and reward catalogue. The activation page currently advertises 1,000 free starter points for eligible accounts.",
+      "url": "https://id.supercell.com/nl/",
+      "source": "https://support.supercell.com/supercell-id/nl/articles/id-rewards.html"
+    },
+    {
+      "id": "esports",
+      "category": "Supercell",
+      "game": "Brawl Stars",
+      "title": "Brawl Stars Esports",
+      "label": "Check events",
+      "description": "Official event hub for eligible viewing or participation rewards. Check event-specific rules.",
+      "url": "https://event.supercell.com/brawlstars/en",
+      "source": "https://event.supercell.com/brawlstars/en"
+    },
+    {
+      "id": "winterfest",
+      "category": "Daily",
+      "game": "Fortnite",
+      "title": "Winterfest 2026",
+      "label": "Limited event",
+      "description": "Open presents in the cabin; Snaffle outfit after 4 gifts and Tanker after 8. Also includes cosmetic accessories.",
+      "url": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
+      "source": "https://www.fortnite.com/news/fortnite-winterfest-2026-theres-snow-place-like-home",
+      "end": "2027-01-09T00:00:00Z"
+    },
+    {
+      "id": "medal-advent",
+      "category": "Daily",
+      "game": "Roblox",
+      "title": "Medal UGC Advent Calendar",
+      "label": "Limited event",
+      "description": "New quests during December; Limited UGC and profile items, subject to stock. Link your Roblox account if eligible.",
+      "url": "https://medal.tv/quests/event/ugc-advent-calendar-2026",
+      "source": "https://medal.tv/learn/ugc-advent-calendar",
+      "end": "2027-01-02T04:59:00Z"
+    },
+    {
+      "id": "daily-store",
+      "category": "Daily",
+      "game": "Supercell",
+      "title": "Store & ID mission check",
+      "label": "Recurring check",
+      "description": "Visit the official store and ID mission catalogue for changing bonuses and rewards. Not every game has a daily gift.",
+      "url": "https://id.supercell.com/nl/",
+      "source": "https://support.supercell.com/supercell-id/nl/articles/id-rewards.html"
+    },
+    {
+      "id": "epic-free",
+      "category": "Daily",
+      "game": "Epic Games",
+      "title": "Epic free games & extras",
+      "label": "Weekly / holiday rotation",
+      "description": "Official free game and extras catalogue. Offers change; check each listing for eligibility and age ratings.",
+      "url": "https://store.epicgames.com/free-games?lang=nl",
+      "source": "https://store.epicgames.com/free-games?lang=nl"
+    },
+    {
+      "id": "lego",
+      "category": "Link accounts",
+      "game": "Fortnite",
+      "title": "LEGO × Epic",
+      "label": "Free account link",
+      "description": "Explorer Emilie and Mr. Dappermint outfits announced for connecting eligible Epic and LEGO accounts. Check current availability.",
+      "url": "https://www.epicgames.com/account/connections",
+      "source": "https://www.fortnite.com/news/lego-fortnite-brick-life-build-your-life-in-the-big-city"
+    },
+    {
+      "id": "disney",
+      "category": "Link accounts",
+      "game": "Fortnite",
+      "title": "MyDisney × Epic",
+      "label": "Eligibility required",
+      "description": "Park Day Peely outfit announced for eligible linked accounts. Availability depends on regional and account eligibility.",
+      "url": "https://www.fortnite.com/disney?lang=en-US",
+      "source": "https://www.fortnite.com/disney?lang=en-US"
+    },
+    {
+      "id": "medal-link",
+      "category": "Link accounts",
+      "game": "Roblox",
+      "title": "Roblox × Medal",
+      "label": "Quest based",
+      "description": "Access partnered UGC quests and free profile customizations; each quest has its own requirements and stock.",
+      "url": "https://medal.tv/learn/link-roblox-to-medal",
+      "source": "https://medal.tv/learn/link-roblox-to-medal"
+    },
+    {
+      "id": "twitch",
+      "category": "Drops & quests",
+      "game": "Twitch",
+      "title": "Twitch Drops",
+      "label": "Live catalogue",
+      "description": "Find current campaigns, reward requirements and watch progress in the official Drops dashboard.",
+      "url": "https://www.twitch.tv/drops/campaigns",
+      "source": "https://help.twitch.tv/s/article/mission-based-drops"
+    },
+    {
+      "id": "rl",
+      "category": "Drops & quests",
+      "game": "Rocket League",
+      "title": "Rocket League Fan Rewards",
+      "label": "Campaign based",
+      "description": "Link eligible accounts and watch designated official esports broadcasts for Fan Rewards.",
+      "url": "https://www.rocketleague.com/competitive/",
+      "source": "https://www.rocketleague.com/competitive/"
+    },
+    {
+      "id": "medal",
+      "category": "Drops & quests",
+      "game": "Roblox",
+      "title": "Medal Quests",
+      "label": "Live catalogue",
+      "description": "Browse active quests, eligible Roblox UGC and stock on Medal.",
+      "url": "https://medal.tv/quests",
+      "source": "https://medal.tv/learn/link-roblox-to-medal"
+    },
+    {
+      "id": "discord",
+      "category": "Drops & quests",
+      "game": "Discord",
+      "title": "Discord Quests",
+      "label": "Account specific",
+      "description": "Check available quests and their eligibility terms; rewards may include game cosmetics or Discord avatar decorations.",
+      "url": "https://discord.com/quests",
+      "source": "https://support.discord.com/hc/en-us/articles/22225719947543-Discord-Quests-FAQ"
+    },
+    {
+      "id": "nvidia",
+      "category": "Drops & quests",
+      "game": "NVIDIA",
+      "title": "NVIDIA App rewards",
+      "label": "Account specific",
+      "description": "Check the app's redeem section for official promotion availability and eligibility.",
+      "url": "https://www.nvidia.com/en-us/software/nvidia-app/",
+      "source": "https://www.nvidia.com/en-us/software/nvidia-app/"
+    },
+    {
+      "id": "minecraft",
+      "category": "Drops & quests",
+      "game": "Minecraft",
+      "title": "Minecraft news & promotions",
+      "label": "Campaign based",
+      "description": "Official announcements for seasonal capes, cosmetics and community events.",
+      "url": "https://www.minecraft.net/en-us/articles",
+      "source": "https://www.minecraft.net/en-us/articles"
+    }
+  ]
+}
