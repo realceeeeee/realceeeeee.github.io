@@ -1,5 +1,5 @@
 {
-  "verifiedOn": "2026-12-24",
+  "verifiedOn": "2026-12-25",
   "items": [
     {
       "id": "xbox",
@@ -312,6 +312,167 @@
       "description": "Official announcements for seasonal capes, cosmetics and community events.",
       "url": "https://www.minecraft.net/en-us/articles",
       "source": "https://www.minecraft.net/en-us/articles"
+    },
+    {
+      "id": "osu-supporter",
+      "category": "Subscriptions",
+      "game": "osu!",
+      "title": "osu!supporter",
+      "label": "Optional paid supporter period",
+      "description": "Cosmetic profile badge and name colour; extra skin elements; additional ranking and search filters; no gameplay score advantage.",
+      "url": "https://osu.ppy.sh/wiki/en/osu%21supporter",
+      "source": "https://osu.ppy.sh/wiki/en/osu%21supporter"
+    },
+    {
+      "id": "geometry-dash-daily",
+      "category": "Daily",
+      "game": "Geometry Dash",
+      "title": "Featured daily levels",
+      "label": "Recurring in-game content",
+      "description": "Daily Level is a recurring featured community level. Its current title changes; completion and achievement information are documented in the community wiki.",
+      "url": "https://geometrydash.wiki.gg/wiki/Daily_Level",
+      "source": "https://geometrydash.wiki.gg/wiki/Daily_Level"
+    },
+    {
+      "id": "trackmania-club",
+      "category": "Subscriptions",
+      "game": "Trackmania",
+      "title": "Trackmania access information",
+      "label": "Access-plan reference",
+      "description": "Starter and Club access feature information; review the publisher's overview for current regional terms.",
+      "url": "https://www.trackmania.com/access?lang=en",
+      "source": "https://www.trackmania.com/access?lang=en"
+    },
+    {
+      "id": "fallguys-fame-pass",
+      "category": "Drops & quests",
+      "game": "Fall Guys",
+      "title": "Fame Pass information",
+      "label": "Season-based progression",
+      "description": "Publisher information about the seasonal cosmetic reward track. Current content and eligibility may change.",
+      "url": "https://www.fallguys.com/fame-pass?lang=en-US",
+      "source": "https://www.fallguys.com/fame-pass?lang=en-US"
+    },
+    {
+      "id": "minecraft-snowball-2026",
+      "category": "Drops & quests",
+      "game": "Minecraft",
+      "title": "Snowball Showdown capes",
+      "label": "Announced · opens 26 Dec",
+      "description": "Minecraft announced a Bedrock winter community event scheduled for Dec 26 to Jan 2, with team participation capes for eligible participants. See the official announcement for details; availability begins on Dec 26.",
+      "url": "https://www.minecraft.net/sv-se/article/snowball-showdown",
+      "end": "2027-01-03T07:59:00Z",
+      "source": "https://www.minecraft.net/sv-se/article/snowball-showdown"
+    },
+    {
+      "id": "sims-free-updates",
+      "category": "Drops & quests",
+      "game": "The Sims 4",
+      "title": "Free content updates",
+      "label": "Game update announcements",
+      "description": "The official news page lists game patches and free content updates including the December inclusive Create-a-Sim and build items announcement. Check the latest release notes.",
+      "url": "https://www.ea.com/games/the-sims/the-sims-4/news",
+      "source": "https://www.ea.com/games/the-sims/the-sims-4/news"
+    },
+    {
+      "id": "pokemon-mystery-gift",
+      "category": "Drops & quests",
+      "game": "Pokémon Scarlet",
+      "title": "Mystery Gift apparel",
+      "label": "Publisher announcement · verify",
+      "description": "The official Pokémon news page announced a version-specific tracksuit distribution beginning July 22, 2025; the publisher says distribution may end without notice. Availability is not independently confirmed.",
+      "url": "https://sv-news.pokemon.co.jp/en/page/381.html",
+      "source": "https://sv-news.pokemon.co.jp/en/page/381.html"
+    },
+    {
+      "id": "subway-world-tour",
+      "category": "Drops & quests",
+      "game": "Subway Surfers",
+      "title": "World Tour announcements",
+      "label": "Current season reference",
+      "description": "Official rotating World Tour page lists the current destination, characters and boards. Check the current event in the game; this listing does not confirm free items.",
+      "url": "https://subwaysurfers.com/world-tour/",
+      "source": "https://subwaysurfers.com/world-tour/"
+    },
+    {
+      "id": "chess-puzzle-events",
+      "category": "Daily",
+      "game": "Chess.com",
+      "title": "Puzzle event announcements",
+      "label": "Event reference",
+      "description": "Public information about the 12 Days of Checkmate puzzle series. Check the announcement date and current availability.",
+      "url": "https://www.chess.com/news/view/announcing-12-days-of-checkmate-2026",
+      "source": "https://www.chess.com/news/view/announcing-12-days-of-checkmate-2026"
+    },
+    {
+      "id": "pokemon-violet-mystery-gift",
+      "category": "Drops & quests",
+      "game": "Pokémon Violet",
+      "title": "Mystery Gift apparel",
+      "label": "Publisher announcement · verify",
+      "description": "The official Pokémon news page announced a version-specific tracksuit distribution beginning July 22, 2025; the publisher says distribution may end without notice. Availability is not independently confirmed.",
+      "url": "https://sv-news.pokemon.co.jp/en/page/381.html",
+      "source": "https://sv-news.pokemon.co.jp/en/page/381.html"
+    },
+    {
+      "id": "nintendo-icon-missions",
+      "category": "Drops & quests",
+      "game": "Nintendo",
+      "title": "Nintendo Switch Online icon missions",
+      "label": "Membership feature",
+      "description": "Nintendo documents a missions-and-rewards feature for profile icon customization. Membership and regional conditions apply.",
+      "url": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/57939/p/992/c/973",
+      "source": "https://en-americas-support.nintendo.com/app/answers/detail/a_id/57939/p/992/c/973"
+    },
+    {
+      "id": "my-nintendo-dec-2026",
+      "category": "Drops & quests",
+      "game": "Nintendo",
+      "title": "My Nintendo December roundup",
+      "label": "Publisher roundup",
+      "description": "Nintendo's official December news summarizes available rewards and activities. Regional and account eligibility vary.",
+      "url": "https://www.nintendo.com/us/whatsnew/my-nintendo-december-wrap-up-2026/",
+      "source": "https://www.nintendo.com/us/whatsnew/my-nintendo-december-wrap-up-2026/"
+    },
+    {
+      "id": "boom-beach-dec-2026",
+      "category": "Drops & quests",
+      "game": "Boom Beach",
+      "title": "December event calendar",
+      "label": "Publisher event calendar",
+      "description": "Official December calendar lists limited-time events, a festive gift and seasonal updates; consult dates in the announcement.",
+      "url": "https://supercell.com/en/games/boombeach/blog/blog/this-december-on-boom-beach-2026/",
+      "source": "https://supercell.com/en/games/boombeach/blog/blog/this-december-on-boom-beach-2026/"
+    },
+    {
+      "id": "forza-horizon-holiday-2026",
+      "category": "Drops & quests",
+      "game": "Forza Horizon 5",
+      "title": "Horizon Holiday Mix-up",
+      "label": "Dec 3–31 · event rewards",
+      "description": "The publisher announced a December festival playlist with four returning reward cars across the holiday weeks. Check the official calendar for current week availability.",
+      "url": "https://forza.net/news/forza-horizon-5-horizon-holiday-mixup-2026",
+      "source": "https://forza.net/news/forza-horizon-5-horizon-holiday-mixup-2026"
+    },
+    {
+      "id": "hay-day-task-events",
+      "category": "Drops & quests",
+      "game": "Hay Day",
+      "title": "Task events overview",
+      "label": "Recurring event information",
+      "description": "Supercell explains the game's task events. Event-specific rewards and schedules vary.",
+      "url": "https://support.supercell.com/hay-day/en/articles/task-events.html",
+      "source": "https://support.supercell.com/hay-day/en/articles/task-events.html"
+    },
+    {
+      "id": "pokemon-go-winter-2026",
+      "category": "Drops & quests",
+      "game": "Pokémon GO",
+      "title": "Winter Holiday event announcement",
+      "label": "Dec 22–28 · event news",
+      "description": "Official news describes December's holiday-themed content and seasonal event. Dates and availability are local; no purchases or paid rewards are promoted here.",
+      "url": "https://pokemongo.com/news/winter-holiday-2026",
+      "source": "https://pokemongo.com/news/winter-holiday-2026"
     }
   ]
 }
