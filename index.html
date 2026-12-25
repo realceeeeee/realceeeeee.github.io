@@ -40,6 +40,30 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
 @media(max-width:420px){.hub-content{padding:12px}.hub-tab{padding:6px 8px}.hub-link-card{padding:10px}}
 
 .hub-directory-tools{display:grid;grid-template-columns:1fr auto;align-items:center;gap:6px;margin-bottom:12px}.hub-directory-tools label{font-size:11px;color:#b9b9b9;grid-column:1/-1}.hub-directory-tools select{grid-column:1}.hub-directory-tools span{grid-column:2;white-space:nowrap}.hub-crypto-head{font-size:12px;margin:17px 0 7px}.hub-crypto-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 15px}.hub-crypto-card{border:1px solid #ffffff25;border-radius:8px;background:#0c0c0c;padding:10px;overflow-wrap:anywhere}.hub-crypto-card strong{font-size:12px;line-height:1.3}.hub-crypto-card p{color:#b6b6b6;font-size:11px;margin:6px 0 0;line-height:1.45}@media(max-width:350px){.hub-crypto-grid{grid-template-columns:1fr}}
+/* Extension releases */
+#extensions{width:min(100%,416px);margin:0 auto 23px;scroll-margin-top:24px}
+#extensions .tool-icon svg{width:18px;height:18px}
+.extension-card{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--panel);margin-top:12px}
+.extension-card header{display:flex;align-items:center;gap:11px}
+.extension-card img{border-radius:9px;border:1px solid var(--line)}
+.extension-card h2{margin:0;font-size:15px;line-height:1.35}
+.extension-card small{font-size:12px;color:#bdbdbd}
+.release-label{margin-left:auto;border:1px solid #fff4;border-radius:20px;padding:3px 9px;color:#dedede;font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
+.extension-card p{margin:13px 0;color:#d0d0d0;font-size:13px}
+.extension-download{display:flex;align-items:center;justify-content:center;gap:8px;min-height:42px;border-radius:8px;background:#ededed;color:#0a0a0a;font-size:13px;font-weight:650;transition:box-shadow .2s}
+.extension-download:hover{background:#fff;box-shadow:0 0 16px #fff3}
+.extension-install{margin-top:10px;color:#bbb;font-size:12px}
+.extension-install summary{padding:5px 0;text-align:center}
+.extension-install summary:hover{color:white}
+.extension-install summary::after{content:' +';margin-left:4px}
+.extension-install[open] summary::after{content:' −'}
+.extension-install ol{padding-left:20px;margin:6px 0}
+.extension-install li+li{margin-top:5px}
+.extension-install p{font-size:12px;margin:10px 0 0}
+@media(prefers-reduced-motion:no-preference){
+  #extensions[open] .extension-card{animation:showRelease .2s ease-out}
+  @keyframes showRelease{from{opacity:0;transform:translateY(-5px)}}
+}
 </style>
 </head>
 <body>
@@ -49,10 +73,38 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
 <h1 class="wordmark" aria-label="Century">𝕮𝖊𝖓𝖙𝖚𝖗𝖞</h1>
 <div class="ornament" aria-hidden="true">✦</div>
 <div class="links">
-<button class="link glow" id="discord" type="button" aria-label="Copy Discord name, Century"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.2a17 17 0 0 0-4.1-1.3l-.5 1a15.4 15.4 0 0 0-6.2 0l-.5-1a17 17 0 0 0-4.1 1.3C1.7 9 1 12.7 1.3 16.4A17 17 0 0 0 6.4 19l1.1-1.8-1.7-.8.4-.3c3.4 1.6 8.2 1.6 11.6 0l.4.3-1.7.8 1.1 1.8a17 17 0 0 0 5.1-2.6c.4-4.2-.8-7.9-3-11.2ZM8.5 14.3c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Z"/></svg>Century</button>
+<button class="link glow" id="discord" type="button" aria-label="Copy Discord username, dracaire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.2a17 17 0 0 0-4.1-1.3l-.5 1a15.4 15.4 0 0 0-6.2 0l-.5-1a17 17 0 0 0-4.1 1.3C1.7 9 1 12.7 1.3 16.4A17 17 0 0 0 6.4 19l1.1-1.8-1.7-.8.4-.3c3.4 1.6 8.2 1.6 11.6 0l.4.3-1.7.8 1.1 1.8a17 17 0 0 0 5.1-2.6c.4-4.2-.8-7.9-3-11.2ZM8.5 14.3c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Z"/></svg>dracaire</button>
 <a class="link glow" href="https://github.com/realceeeeee" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.73 2.64 1.23 3.28.94.1-.73.39-1.23.71-1.51-2.49-.28-5.11-1.24-5.11-5.54 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.71.79 1.15 1.79 1.15 3.02 0 4.31-2.62 5.25-5.12 5.53.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>GitHub</a>
 </div><div class="copy-status" id="discordStatus" role="status"></div>
 </section>
+<details class="hub-disclosure" id="extensions">
+  <summary class="tool-toggle glow">
+    <span class="tool-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 5h5a3 3 0 1 1 6 0h4v5a3 3 0 1 1 0 6v4h-5a3 3 0 1 0-6 0H4v-5a3 3 0 1 0 0-6Z"/></svg></span>
+    <span class="tool-text"><span class="tool-title">Extensions</span><br><span class="tool-desc">RC7 · Roblox Toolkit</span></span>
+    <span class="hub-chevron" aria-hidden="true">›</span>
+  </summary>
+  <article class="extension-card">
+    <header>
+      <img src="./extensions/rc7/icon.png" width="44" height="44" alt="">
+      <div><h2>RC7 <small>v1.8.0</small></h2><small>Chrome &amp; Edge</small></div>
+      <span class="release-label">Alpha</span>
+    </header>
+    <p>Customize your Roblox sidebar, preview outfits, check Rolimons price updates and revisit your activity in Rewind.</p>
+    <a class="extension-download" href="./extensions/rc7/1.8.0/Alpha%20release.zip" download="Alpha release.zip" aria-label="Download RC7 v1.8.0 Alpha release ZIP">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+      Download ZIP
+    </a>
+    <details class="extension-install">
+      <summary>How to install</summary>
+      <ol>
+        <li>Extract the ZIP and keep the <strong>RC7</strong> folder on your computer.</li>
+        <li>Open <code>chrome://extensions</code> or <code>edge://extensions</code> and enable <strong>Developer mode</strong>.</li>
+        <li>Click <strong>Load unpacked</strong>, select the <strong>RC7</strong> folder containing <code>manifest.json</code> and refresh Roblox.</li>
+      </ol>
+      <p>Updating? Copy the contents of RC7 into your existing extension folder and click <strong>Reload</strong> to keep your settings.</p>
+    </details>
+  </article>
+</details>
 <section class="player" aria-label="Music player">
 <div class="player-top"><div class="disc" aria-hidden="true"></div><div class="song"><div class="track-name" id="trackName">WASTE</div><div class="artist" id="artist">Kxllswxtch</div><div class="status" id="audioStatus" role="status">Loading…</div></div><button id="play" class="play" aria-label="Play music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button></div>
 <div class="wave" id="wave" aria-hidden="true"></div>
@@ -128,7 +180,19 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
 const $=id=>document.getElementById(id);
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 async function copyText(value){if(navigator.clipboard&&window.isSecureContext)return navigator.clipboard.writeText(value);const el=document.createElement('textarea');el.value=value;el.style.position='fixed';el.style.opacity='0';document.body.appendChild(el);el.select();const ok=document.execCommand('copy');el.remove();if(!ok)throw Error('copy failed')}
-$('discord').addEventListener('click',async()=>{try{await copyText('Century');$('discordStatus').textContent='Discord name copied';}catch{$('discordStatus').textContent='Discord name: Century';}setTimeout(()=>$('discordStatus').textContent='',2500)});
+let discordTimer;
+$('discord').addEventListener('click',async()=>{
+  const username=$('discord').textContent.trim();
+  const status=$('discordStatus');
+  clearTimeout(discordTimer);
+  try{
+    await copyText(username);
+    status.textContent='Discord username copied';
+    discordTimer=setTimeout(()=>{status.textContent=''},2500);
+  }catch{
+    status.textContent='Copy manually: '+username;
+  }
+});
 $('toolToggle').addEventListener('click',()=>{const show=$('calc').hidden;$('calc').hidden=!show;$('toolToggle').setAttribute('aria-expanded',String(show));});
 function calculate(oldDpi,newDpi,sensitivity){if(![oldDpi,newDpi,sensitivity].every(v=>Number.isFinite(v)&&v>0))return null;const edpi=oldDpi*sensitivity,ratio=newDpi/oldDpi,result=edpi/newDpi,change=(result/sensitivity-1)*100;return [result,edpi,ratio,change].every(Number.isFinite)?{result,edpi,ratio,change}:null}
 const fmt=v=>new Intl.NumberFormat('en-US',{maximumSignificantDigits:9}).format(v);
