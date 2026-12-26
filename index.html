@@ -68,6 +68,14 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
   #extensions:not([hidden]) .extension-card{animation:showRelease .2s ease-out}
   @keyframes showRelease{from{opacity:0;transform:translateY(-5px)}}
 }
+/* Release navigation */
+.release-links{margin-top:12px}
+#software{width:min(100%,416px);margin:0 auto 23px;scroll-margin-top:24px}
+#softwareToggle svg{fill:none}
+#softwareToggle[aria-expanded="true"]{border-color:white;background:#ffffff20;box-shadow:0 0 15px #ffffff30;animation:none}
+#software .extension-card:first-child{margin-top:0}
+.release-icon{width:44px;height:44px;flex:none;font-size:23px}
+#extensions[hidden],#software[hidden]{display:none!important}
 </style>
 </head>
 <body>
@@ -79,7 +87,9 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
 <div class="links">
 <button class="link glow" id="discord" type="button" aria-label="Century — copy Discord username" title="Copy Discord username"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.7 5.2a17 17 0 0 0-4.1-1.3l-.5 1a15.4 15.4 0 0 0-6.2 0l-.5-1a17 17 0 0 0-4.1 1.3C1.7 9 1 12.7 1.3 16.4A17 17 0 0 0 6.4 19l1.1-1.8-1.7-.8.4-.3c3.4 1.6 8.2 1.6 11.6 0l.4.3-1.7.8 1.1 1.8a17 17 0 0 0 5.1-2.6c.4-4.2-.8-7.9-3-11.2ZM8.5 14.3c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Zm7 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.9.9 1.8 2c0 1.1-.8 2-1.8 2Z"/></svg>Century</button>
 <a class="link glow" href="https://github.com/realceeeeee" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-2.1c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.73 2.64 1.23 3.28.94.1-.73.39-1.23.71-1.51-2.49-.28-5.11-1.24-5.11-5.54 0-1.23.44-2.23 1.15-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.55.23 2.7.11 2.98.71.79 1.15 1.79 1.15 3.02 0 4.31-2.62 5.25-5.12 5.53.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>GitHub</a>
-<button class="link glow" id="extensionsToggle" type="button" aria-controls="extensions" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 5h5a3 3 0 1 1 6 0h4v5a3 3 0 1 1 0 6v4h-5a3 3 0 1 0-6 0H4v-5a3 3 0 1 0 0-6Z"/></svg>Extensions</button>
+</div>
+<div class="links release-links"><button class="link glow" id="extensionsToggle" type="button" aria-controls="extensions" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 5h5a3 3 0 1 1 6 0h4v5a3 3 0 1 1 0 6v4h-5a3 3 0 1 0-6 0H4v-5a3 3 0 1 0 0-6Z"/></svg>Extensions</button>
+<button class="link glow" id="softwareToggle" type="button" aria-controls="software" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>Software &amp; Programs</button>
 </div><div class="copy-status" id="discordStatus" role="status"></div>
 </section>
 <section class="hub-disclosure" id="extensions" aria-labelledby="extensionsToggle" hidden>
@@ -104,6 +114,39 @@ html{scroll-behavior:smooth} body{margin:0;min-height:100vh;background:#000;colo
       <p>Updating? Copy the contents of RC7 into your existing extension folder and click <strong>Reload</strong> to keep your settings.</p>
     </details>
   </article>
+  <article class="extension-card">
+    <header><span class="tool-icon release-icon" aria-hidden="true">◇</span><div><h2>DiepKit <small>v1.5.1</small></h2><small>Chrome &amp; Edge</small></div></header>
+    <p>Custom HUD, display preferences, configurable shortcuts, builds and spectator memory for your own custom servers.</p>
+    <a class="extension-download" href="./extensions/diepkit/1.5.1/DiepKit-v1.5.1.zip" download>Download ZIP</a>
+    <details class="extension-install"><summary>How to install</summary><ol><li>Extract the ZIP.</li><li>Open <code>chrome://extensions</code> or <code>edge://extensions</code> and enable Developer mode.</li><li>Load the extracted folder containing <code>manifest.json</code>. Press minus on Diep.io to open the menu.</li></ol></details>
+  </article>
+</section>
+<section class="hub-disclosure" id="software" aria-labelledby="softwareToggle" hidden>
+  <article class="extension-card">
+    <header><span class="tool-icon release-icon" aria-hidden="true">▣</span><div><h2>Roblox FPS Counter <small></small></h2><small>Windows x64</small></div></header>
+    <p>Standalone Roblox FPS monitoring utility. Existing unsigned executable; Windows may display a security warning.</p>
+    <a class="extension-download" href="./software/Roblox-FPS.exe" download>Download EXE</a>
+    
+  </article>
+  <article class="extension-card">
+    <header><span class="tool-icon release-icon" aria-hidden="true">⌨</span><div><h2>Roblox Ladder Flick <small></small></h2><small>AutoHotkey v2 · Studio play-test</small></div></header>
+    <p>One-shot camera flick and jump for testing movement in your own Roblox Studio experience. F6 triggers it; F10 exits.</p>
+    <a class="extension-download" href="./software/Roblox-Ladder-Flick.ahk" download>Download AHK</a>
+    
+  </article>
+  <article class="extension-card">
+    <header><span class="tool-icon release-icon" aria-hidden="true">⌨</span><div><h2>Roblox Wallhop <small></small></h2><small>AutoHotkey v2 · Studio play-test</small></div></header>
+    <p>One-shot jump and adjustable return flick for testing wall movement in your own Roblox Studio experience. F7 triggers it; F10 exits.</p>
+    <a class="extension-download" href="./software/Roblox-Wallhop.ahk" download>Download AHK</a>
+    
+  </article>
+  <article class="extension-card">
+    <header><span class="tool-icon release-icon" aria-hidden="true">⌨</span><div><h2>Fortnite Practice Remap <small></small></h2><small>AutoHotkey v2</small></div></header>
+    <p>One-to-one F8 → G edit-key remap while Fortnite is active. No repeated edits or automated sequences. F10 exits.</p>
+    <a class="extension-download" href="./software/Fortnite-Practice.ahk" download>Download AHK</a>
+    
+  </article>
+<p class="notice">Scripts require AutoHotkey v2. Use only in permitted practice environments; check the game and event rules. The two Roblox test scripts are limited to Roblox Studio.</p>
 </section>
 <section class="player" aria-label="Music player">
 <div class="player-top"><div class="disc" aria-hidden="true"></div><div class="song"><div class="track-name" id="trackName">WASTE</div><div class="artist" id="artist">Kxllswxtch</div><div class="status" id="audioStatus" role="status">Loading…</div></div><button id="play" class="play" aria-label="Play music"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button></div>
@@ -193,10 +236,10 @@ $('discord').addEventListener('click',async()=>{
     status.textContent='Copy manually: '+username;
   }
 });
-const extensionsToggle=$('extensionsToggle'), extensionsPanel=$('extensions');
-extensionsToggle.addEventListener('click',()=>{
-  extensionsPanel.hidden=!extensionsPanel.hidden;
-  extensionsToggle.setAttribute('aria-expanded',String(!extensionsPanel.hidden));
+const releases=[[$('extensionsToggle'),$('extensions')],[$('softwareToggle'),$('software')]];
+for(const [toggle,panel] of releases)toggle.addEventListener('click',()=>{
+  const show=panel.hidden;
+  for(const [button,section] of releases){section.hidden=section!==panel||!show;button.setAttribute('aria-expanded',String(!section.hidden));}
 });
 $('toolToggle').addEventListener('click',()=>{const show=$('calc').hidden;$('calc').hidden=!show;$('toolToggle').setAttribute('aria-expanded',String(show));});
 function calculate(oldDpi,newDpi,sensitivity){if(![oldDpi,newDpi,sensitivity].every(v=>Number.isFinite(v)&&v>0))return null;const edpi=oldDpi*sensitivity,ratio=newDpi/oldDpi,result=edpi/newDpi,change=(result/sensitivity-1)*100;return [result,edpi,ratio,change].every(Number.isFinite)?{result,edpi,ratio,change}:null}
