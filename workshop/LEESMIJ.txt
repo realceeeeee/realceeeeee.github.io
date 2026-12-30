@@ -1,0 +1,35 @@
+ZEEUWSE DORPSCOLLECTIE — VOL. 1
+15 originele Zeeuwse dorpshuisjes, schaal H0 (1:87)
+
+INHOUD
+15 mappen met telkens twee STL-bestanden.
+HUIS: holle gevelconstructie met open onderzijde, kozijnen, deuren en reliëf.
+DAK: losse dakpartij met dakpanreliëf en schoorsteen.
+Alle coördinaten zijn in millimeters, op 1:87-schaal. De maten hieronder zijn
+de nominale gevelmaten; kleine details en dakoverstek komen daar nog bij.
+De overzichtsafbeelding is een digitale, ingekleurde weergave van de modellen;
+de STL's zelf bevatten geen kleur, losse beglazing of interieur.
+
+CONTROLE & BEPERKINGEN
+De 30 STL-bestanden zijn gecontroleerd op een gesloten randtopologie,
+verbonden geometrie en geldige bestandsstructuur. Digitale controle is geen
+praktische printtest, pasvormtest of validatie van printer-/materiaalinstellingen.
+Dit zijn 3D-modellen, geen geslicede CTB-bestanden. Er zijn geen
+resininstellingen, supports, oriëntaties of belichtingstijden meegeleverd.
+
+MODELLEN (breedte × diepte in mm)
+01 Vissershuisje               55 x 70
+02 Arbeiderswoning             48 x 78
+03 Duinhuisje                  63 x 54
+04 Trapgevelhuis               59 x 84
+05 Dorpswinkel                 74 x 83
+06 Schipperswoning             66 x 81
+07 Witgepleisterd huis         60 x 68
+08 Hoekwoning                  72 x 70
+09 Oude smederij               78 x 86
+10 Dokterswoning               91 x 80
+11 Klokgevelhuis               55 x 80
+12 Boerenknechthuis            73 x 54
+13 Dorpspastorie               84 x 84
+14 Kustwoning                  51 x 67
+15 Kleine herberg              88 x 89

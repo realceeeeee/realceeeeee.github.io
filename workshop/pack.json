@@ -1,0 +1,91 @@
+{
+  "parts": [
+    {
+      "file": "models/Overview.zip",
+      "bytes": 1342237,
+      "keep": 1342013
+    },
+    {
+      "file": "models/01_Vissershuisje.zip",
+      "bytes": 5065646,
+      "keep": 5065449
+    },
+    {
+      "file": "models/02_Arbeiderswoning.zip",
+      "bytes": 4093244,
+      "keep": 4093039
+    },
+    {
+      "file": "models/03_Duinhuisje.zip",
+      "bytes": 4158311,
+      "keep": 4158126
+    },
+    {
+      "file": "models/04_Trapgevelhuis.zip",
+      "bytes": 6847020,
+      "keep": 6846823
+    },
+    {
+      "file": "models/05_Dorpswinkel.zip",
+      "bytes": 8266347,
+      "keep": 8266158
+    },
+    {
+      "file": "models/06_Schipperswoning.zip",
+      "bytes": 7222615,
+      "keep": 7222410
+    },
+    {
+      "file": "models/07_Witgepleisterd_huis.zip",
+      "bytes": 3481247,
+      "keep": 3481026
+    },
+    {
+      "file": "models/08_Hoekwoning.zip",
+      "bytes": 6830124,
+      "keep": 6829939
+    },
+    {
+      "file": "models/09_Oude_smederij.zip",
+      "bytes": 6146185,
+      "keep": 6145988
+    },
+    {
+      "file": "models/10_Dokterswoning.zip",
+      "bytes": 8780820,
+      "keep": 8780623
+    },
+    {
+      "file": "models/11_Klokgevelhuis.zip",
+      "bytes": 6161876,
+      "keep": 6161679
+    },
+    {
+      "file": "models/12_Boerenknechthuis.zip",
+      "bytes": 3962534,
+      "keep": 3962325
+    },
+    {
+      "file": "models/13_Dorpspastorie.zip",
+      "bytes": 9647587,
+      "keep": 9647390
+    },
+    {
+      "file": "models/14_Kustwoning.zip",
+      "bytes": 5067595,
+      "keep": 5067410
+    },
+    {
+      "file": "models/15_Kleine_herberg.zip",
+      "bytes": 8260487,
+      "keep": 8260286
+    },
+    {
+      "file": "models/end.bin",
+      "bytes": 2861,
+      "keep": 2861
+    }
+  ],
+  "size": 95333545,
+  "sha256": "a0697773ead29596a40b0ea30d93e4a7698a3bc67c5f9cb26718e6ac787fe07a"
+}

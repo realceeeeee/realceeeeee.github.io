@@ -1,0 +1,681 @@
+{
+  "models": [
+    {
+      "id": 1,
+      "name": "01_Vissershuisje",
+      "footprint_mm": [
+        55,
+        70
+      ],
+      "eaves_mm": 33,
+      "rise_mm": 23,
+      "roof": "gable",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 15842.92,
+        "triangles": 553016
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 8604.74,
+        "triangles": 104878
+      }
+    },
+    {
+      "id": 2,
+      "name": "02_Arbeiderswoning",
+      "footprint_mm": [
+        48,
+        78
+      ],
+      "eaves_mm": 40,
+      "rise_mm": 25,
+      "roof": "gable",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 18859.62,
+        "triangles": 393432
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 8391.44,
+        "triangles": 103708
+      }
+    },
+    {
+      "id": 3,
+      "name": "03_Duinhuisje",
+      "footprint_mm": [
+        63,
+        54
+      ],
+      "eaves_mm": 30,
+      "rise_mm": 27,
+      "roof": "cross",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 12879.81,
+        "triangles": 358648
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 7655.28,
+        "triangles": 93566
+      }
+    },
+    {
+      "id": 4,
+      "name": "04_Trapgevelhuis",
+      "footprint_mm": [
+        59,
+        84
+      ],
+      "eaves_mm": 48,
+      "rise_mm": 30,
+      "roof": "step",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 24497.17,
+        "triangles": 620816
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 10568.68,
+        "triangles": 127838
+      }
+    },
+    {
+      "id": 5,
+      "name": "05_Dorpswinkel",
+      "footprint_mm": [
+        74,
+        83
+      ],
+      "eaves_mm": 56,
+      "rise_mm": 22,
+      "roof": "hip",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 25663.64,
+        "triangles": 781684
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 13350.42,
+        "triangles": 162286
+      }
+    },
+    {
+      "id": 6,
+      "name": "06_Schipperswoning",
+      "footprint_mm": [
+        66,
+        81
+      ],
+      "eaves_mm": 48,
+      "rise_mm": 27,
+      "roof": "mansard",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 25287.03,
+        "triangles": 724008
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 11728.7,
+        "triangles": 141508
+      }
+    },
+    {
+      "id": 7,
+      "name": "07_Witgepleisterd_huis",
+      "footprint_mm": [
+        60,
+        68
+      ],
+      "eaves_mm": 35,
+      "rise_mm": 23,
+      "roof": "gable",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 16217.64,
+        "triangles": 371112
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 9088.66,
+        "triangles": 110776
+      }
+    },
+    {
+      "id": 8,
+      "name": "08_Hoekwoning",
+      "footprint_mm": [
+        72,
+        70
+      ],
+      "eaves_mm": 53,
+      "rise_mm": 24,
+      "roof": "hip",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 22225.1,
+        "triangles": 646480
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 11060.28,
+        "triangles": 133070
+      }
+    },
+    {
+      "id": 9,
+      "name": "09_Oude_smederij",
+      "footprint_mm": [
+        78,
+        86
+      ],
+      "eaves_mm": 35,
+      "rise_mm": 29,
+      "roof": "gable",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 21834.86,
+        "triangles": 550676
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 14557.27,
+        "triangles": 174700
+      }
+    },
+    {
+      "id": 10,
+      "name": "10_Dokterswoning",
+      "footprint_mm": [
+        91,
+        80
+      ],
+      "eaves_mm": 54,
+      "rise_mm": 27,
+      "roof": "hip",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 27993.5,
+        "triangles": 801452
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 15714.01,
+        "triangles": 188536
+      }
+    },
+    {
+      "id": 11,
+      "name": "11_Klokgevelhuis",
+      "footprint_mm": [
+        55,
+        80
+      ],
+      "eaves_mm": 49,
+      "rise_mm": 33,
+      "roof": "bell",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 23792.25,
+        "triangles": 552904
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 9433.85,
+        "triangles": 114490
+      }
+    },
+    {
+      "id": 12,
+      "name": "12_Boerenknechthuis",
+      "footprint_mm": [
+        73,
+        54
+      ],
+      "eaves_mm": 34,
+      "rise_mm": 21,
+      "roof": "gable",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 14491.01,
+        "triangles": 373068
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 8810.44,
+        "triangles": 106566
+      }
+    },
+    {
+      "id": 13,
+      "name": "13_Dorpspastorie",
+      "footprint_mm": [
+        84,
+        84
+      ],
+      "eaves_mm": 58,
+      "rise_mm": 27,
+      "roof": "mansard",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 34221.71,
+        "triangles": 968296
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 15276.84,
+        "triangles": 181266
+      }
+    },
+    {
+      "id": 14,
+      "name": "14_Kustwoning",
+      "footprint_mm": [
+        51,
+        67
+      ],
+      "eaves_mm": 39,
+      "rise_mm": 26,
+      "roof": "cross",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 15943.45,
+        "triangles": 461344
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 7692.19,
+        "triangles": 94018
+      }
+    },
+    {
+      "id": 15,
+      "name": "15_Kleine_herberg",
+      "footprint_mm": [
+        88,
+        89
+      ],
+      "eaves_mm": 48,
+      "rise_mm": 25,
+      "roof": "gable",
+      "body": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 29160.23,
+        "triangles": 786768
+      },
+      "roof_mesh": {
+        "nonmanifold_edges": 0,
+        "components": 1,
+        "volume_mm3": 16887.87,
+        "triangles": 202378
+      }
+    }
+  ],
+  "exported_stl_checks": [
+    {
+      "file": "01_Vissershuisje_HUIS.stl",
+      "triangles": 553016,
+      "dimensions_mm": [
+        55.96,
+        70.96,
+        56.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "01_Vissershuisje_DAK.stl",
+      "triangles": 104878,
+      "dimensions_mm": [
+        57.3,
+        72.3,
+        33.846
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "02_Arbeiderswoning_HUIS.stl",
+      "triangles": 393432,
+      "dimensions_mm": [
+        48.96,
+        78.96,
+        65.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "02_Arbeiderswoning_DAK.stl",
+      "triangles": 103708,
+      "dimensions_mm": [
+        50.3,
+        80.3,
+        35.787
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "03_Duinhuisje_HUIS.stl",
+      "triangles": 358648,
+      "dimensions_mm": [
+        63.96,
+        54.96,
+        57.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "03_Duinhuisje_DAK.stl",
+      "triangles": 93566,
+      "dimensions_mm": [
+        65.3,
+        56.3,
+        36.376
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "04_Trapgevelhuis_HUIS.stl",
+      "triangles": 620816,
+      "dimensions_mm": [
+        59.96,
+        84.96,
+        84.2
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "04_Trapgevelhuis_DAK.stl",
+      "triangles": 127838,
+      "dimensions_mm": [
+        61.3,
+        83.45,
+        39.319
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "05_Dorpswinkel_HUIS.stl",
+      "triangles": 781684,
+      "dimensions_mm": [
+        74.96,
+        83.96,
+        56.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "05_Dorpswinkel_DAK.stl",
+      "triangles": 162286,
+      "dimensions_mm": [
+        76.3,
+        85.3,
+        29.274
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "06_Schipperswoning_HUIS.stl",
+      "triangles": 724008,
+      "dimensions_mm": [
+        66.96,
+        81.96,
+        75.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "06_Schipperswoning_DAK.stl",
+      "triangles": 141508,
+      "dimensions_mm": [
+        68.3,
+        83.3,
+        38.352
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "07_Witgepleisterd_huis_HUIS.stl",
+      "triangles": 371112,
+      "dimensions_mm": [
+        60.96,
+        68.96,
+        58.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "07_Witgepleisterd_huis_DAK.stl",
+      "triangles": 110776,
+      "dimensions_mm": [
+        62.3,
+        70.3,
+        33.868
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "08_Hoekwoning_HUIS.stl",
+      "triangles": 646480,
+      "dimensions_mm": [
+        72.96,
+        70.96,
+        53.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "08_Hoekwoning_DAK.stl",
+      "triangles": 133070,
+      "dimensions_mm": [
+        74.3,
+        72.3,
+        31.019
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "09_Oude_smederij_HUIS.stl",
+      "triangles": 550676,
+      "dimensions_mm": [
+        78.96,
+        86.96,
+        64.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "09_Oude_smederij_DAK.stl",
+      "triangles": 174700,
+      "dimensions_mm": [
+        80.3,
+        88.3,
+        39.746
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "10_Dokterswoning_HUIS.stl",
+      "triangles": 801452,
+      "dimensions_mm": [
+        91.96,
+        80.96,
+        54.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "10_Dokterswoning_DAK.stl",
+      "triangles": 188536,
+      "dimensions_mm": [
+        93.3,
+        82.3,
+        33.466
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "11_Klokgevelhuis_HUIS.stl",
+      "triangles": 552904,
+      "dimensions_mm": [
+        55.56,
+        80.96,
+        87.95
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "11_Klokgevelhuis_DAK.stl",
+      "triangles": 114490,
+      "dimensions_mm": [
+        57.3,
+        79.45,
+        42.29
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "12_Boerenknechthuis_HUIS.stl",
+      "triangles": 373068,
+      "dimensions_mm": [
+        73.96,
+        54.96,
+        55.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "12_Boerenknechthuis_DAK.stl",
+      "triangles": 106566,
+      "dimensions_mm": [
+        75.3,
+        56.3,
+        32.024
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "13_Dorpspastorie_HUIS.stl",
+      "triangles": 968296,
+      "dimensions_mm": [
+        84.96,
+        84.96,
+        85.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "13_Dorpspastorie_DAK.stl",
+      "triangles": 181266,
+      "dimensions_mm": [
+        86.3,
+        86.3,
+        38.312
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "14_Kustwoning_HUIS.stl",
+      "triangles": 461344,
+      "dimensions_mm": [
+        51.96,
+        67.96,
+        65.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "14_Kustwoning_DAK.stl",
+      "triangles": 94018,
+      "dimensions_mm": [
+        53.3,
+        69.3,
+        35.643
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "15_Kleine_herberg_HUIS.stl",
+      "triangles": 786768,
+      "dimensions_mm": [
+        88.96,
+        89.96,
+        73.0
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    },
+    {
+      "file": "15_Kleine_herberg_DAK.stl",
+      "triangles": 202378,
+      "dimensions_mm": [
+        90.3,
+        91.3,
+        35.696
+      ],
+      "nonmanifold_edges": 0,
+      "degenerate_index_triangles": 0
+    }
+  ]
+}
